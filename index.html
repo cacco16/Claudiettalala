@@ -1,0 +1,41 @@
+# 🦋 Claudia Page
+
+Create a single `index.html` file with the following specifications:
+
+## Visual Design
+- **Background**: Deep purple (`#4B0082` or similar rich violet/indigo-purple)
+- **Text at the top**: A centered heading that reads:
+  > "Claudia spero non ti abbiano fatto arrabbiare troppo a lavoro"
+  
+  Style it in a warm golden/cream color (e.g. `#FFD700` or `#FFF8DC`) with an elegant serif or handwritten Google Font. Add a subtle text-shadow glow effect. Animate it in softly on page load (fade + slide down).
+
+## Button
+- A large, centered, circular button containing only the butterfly emoji: **🦋**
+- Style it with a soft glowing border, a gentle pulse animation in loop, and a hover scale effect
+- Font size for the emoji: at least `4rem`
+- Background: semi-transparent white or light lavender with blur (`backdrop-filter`)
+
+## On Button Click — Overlay Screen
+- When the button is clicked, a full-screen overlay appears with:
+  - A deep purple/dark background (slightly different shade from main)
+  - Large, bold centered text: **"TVB❤️❤️❤️❤️"**
+  - The text should animate in (e.g. bounce or pop scale effect)
+  - Floating animated hearts raining or floating upward across the screen (CSS animations)
+  - A small close button (✕) in the top-right corner to dismiss the overlay
+
+## Music 🎵
+- On button click (same moment the overlay appears), play a short cheerful melody
+- Generate the melody using the **Web Audio API** (no external files needed) — a sweet, simple tune using oscillators (e.g. a few notes like C4-E4-G4-C5 in sequence, looping gently)
+- Music stops when the overlay is closed
+
+## Technical Requirements
+- Pure HTML + CSS + JavaScript in a **single `index.html` file**
+- No external dependencies except Google Fonts
+- Mobile responsive
+- Use a Google Font that feels warm and romantic (e.g. `Playfair Display`, `Dancing Script`, or `Lora`)
+- All animations via CSS keyframes
+
+## File structure
+```
+index.html   ← the entire app in one file
+```
